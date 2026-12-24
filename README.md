@@ -40,7 +40,7 @@ Entries say what a project does, not what it markets, and carry its license and 
 - A lead agent that spawns and coordinates child agents, as a hosted or proprietary product: Warp Oz, Devin, Factory Missions, Claude Code agent teams, OpenAI Codex, Kiro, Cursor.
 - Many parallel agent sessions managed from one hosted or proprietary surface: GitHub Copilot cloud agent, Amp, Devin Desktop.
 - Several hosted agents on one shared cloud computer passing work between themselves: Grok Bot.
-- A hosted assistant that can start and message your own Claude Code sessions and projects: Claude Duet.
+- A hosted app that can start and message your own Claude Code sessions and projects: Claude Duet.
 - Routing each new message from a coding agent between a cheap model group and a primary one, with no per-task isolation: HiRoute.
 
 ## Agent company / control planes
@@ -94,7 +94,7 @@ Proprietary or hosted products that coordinate several agents, read from each ve
 - [Amp](https://ampcode.com/docs/orbs/agent-to-agent) - Proprietary hosted coding agent whose agents can start other agents in another project, an orb, or a runner machine, send them instructions and files, and bring results back into the current thread; not run.
 - [Devin Desktop](https://docs.devin.ai/desktop/agent-command-center) - Proprietary desktop IDE whose Agent Command Center is a kanban board, grouped by status, over local agent sessions and cloud Devin sessions on their own VMs; not run.
 - [Grok Bot](https://docs.x.ai/grok-bot/overview) - Proprietary hosted product whose Bots message each other, share context in group chats, and pass task ownership, on one account-wide cloud computer where anything placed on it is available to every Bot; not run.
-- [Claude Duet](https://claude.com/product/claude-duet) - Proprietary hosted Anthropic app, in a waitlist research preview since October 21, 2026 and generally available only since December 10, 2026, that can start and message your own Claude Code sessions and projects, asking before it messages a session or project unless you choose to always allow it, and that cannot message classic projects; on Team plans it turns on December 17, 2026 in supported countries; not run.
+- [Claude Duet](https://claude.com/product/claude-duet) - Proprietary hosted Anthropic app that can start your Claude Code sessions and message your Claude Code sessions and projects, designed to ask before it messages a session, task, or project unless you always allow it, and unable to message classic projects; not run.
 
 ## Related: observability
 
